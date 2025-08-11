@@ -1,0 +1,28 @@
+# --- Python
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+
+# --- Env / secrets
+.env
+.env.*
+# (optionally) keep a safe template in repo:
+# .env.example
+
+# --- Jupyter
+.ipynb_checkpoints/
+
+# --- Local data / generated artifacts
+*.log
+*.tmp
+*.cache/
+
+# --- OS / Editor
+.DS_Store
+.idea/
+.vscode/
+
+# --- Git-in-zip (clean start on your machine)
+.git/
